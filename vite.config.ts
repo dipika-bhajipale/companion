@@ -9,16 +9,8 @@ export default defineConfig({
   plugins: [
     tsconfigPaths(),
     tailwindcss(),
-    tanstackStart({
-      // this repo has a custom src/server.ts (adds error-page handling
-      // around the default TanStack Start handler) — point Start at it
-      server: {
-        entry: "./src/server.ts",
-      },
-    }),
-    // react's plugin must come AFTER tanstackStart()
-    react(),
-    // lets Nitro build output Vercel can zero-config detect
+    tanstackStart(),
     nitro(),
+    react(),
   ],
 });
