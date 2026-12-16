@@ -1,11 +1,3 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": ".output/public",
-  "framework": "nitro",
-  "rewrites": [
-    {
-      "source": "/:path((?!_next/|_vercel/|\\.).*)",
-      "destination": "/api/__server"
-    }
-  ]
+  "framework": "tanstack-start"
 }
